@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iliauni Universe - The Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="start-overlay">
+      <div class="start-box">
+        <h1>Iliauni Universe</h1>
+        <p>
+          You are an Iliauni student. Try to pass exams and enemies without any
+          harm. Use arrow keys to move, F to shoot, and answer quizzes to
+          progress!
+        </p>
+        <button onclick="startGame()">Start Game</button>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="quiz-overlay">
+      <div class="quiz-box">
+        <p id="quiz-step"></p>
+        <h2 id="question-text">Question...</h2>
+        <div id="options-container" class="options"></div>
+      </div>
+    </div>
+
+    <!-- UI Elements -->
+    <div id="hud">
+      <div class="hud-item">
+        <span class="hud-icon">❤️</span>
+        <span id="lives-count">3</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-icon">🔫</span>
+        <span id="bullets-count">20</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-icon">📚</span>
+        <span id="level-count">Level 1</span>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="boss.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
